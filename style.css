@@ -1,3 +1,13 @@
+:root {
+    --primary-color: #2d3436;
+    --secondary-color: #0984e3;
+    --text-color: #2d3436;
+    --background-color: #ffffff;
+    --section-bg-color: #f8f9fa;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -5,107 +15,190 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 20px;
-    background-color: #f4f4f4;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
 }
 
 header {
-    background: #111E27;
+    background-color: #111E27;
     color: white;
     padding: 20px;
-    border-radius: 8px;
+    margin: 20px;
     text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 0 1.5rem;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: var(--section-bg-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: var(--shadow);
+}
+
+h2 {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--secondary-color);
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.achievements, .skills {
+    padding: 2rem;
+    background-color: var(--section-bg-color);
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.skills-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.skills-columns div {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin-bottom: 0.75rem;
+    padding: 0.5rem;
+    transition: var(--transition);
+}
+
+.skills-columns ul li {
+    padding: 0.5rem 1rem;
+    background-color: var(--section-bg-color);
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.skills-columns ul li:hover {
+    transform: translateX(5px);
+    background-color: #e9ecef;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.footer-class {
+    margin-top: 0.75rem;
 }
 
 .custom-link {
     color: white;
-    font-weight: bold; 
-    text-decoration: none; 
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
 }
 
 .custom-link:hover {
-    color: #ccc; 
+    border-bottom-color: white;
+    opacity: 0.9;
 }
 
-.profile {
+/* Estilos para las habilidades blandas con iconos */
+.skills ul li {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    margin-bottom: 20px;
+    gap: 0.75rem;
 }
 
-.profile img {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 20px;
+.skills ul li span {
+    font-size: 1.25rem;
+    min-width: 24px;
 }
 
-h1, h2, h3 {
-    margin: 10px 0;
-}
-
-.skills, .achievements {
-    background: white;
-    padding: 15px;
-    border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    margin-bottom: 20px;
-}
-
-.skills-columns {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-}
-
-.skills-columns div {
-    flex: 1;
-    margin: 10px;
-    min-width: 200px;
-}
-
-ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-ul li {
-    margin: 5px 0;
-    padding: 10px;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    background-color: #333;
-    color: white;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-    margin-top: 40px;
-}
-
-.footer-class {
-    margin-top: 4px;
-}
-
-
-@media (min-width: 600px) {
+/* Responsive design */
+@media (max-width: 768px) {
     .profile {
-        flex-direction: row;
-        align-items: flex-start;
+        grid-template-columns: 1fr;
+        text-align: center;
     }
+
     .profile img {
-        margin-right: 20px;
+        margin: 0 auto;
+    }
+
+    h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .skills-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Animaciones sutiles */
+.profile, .achievements, .skills {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
