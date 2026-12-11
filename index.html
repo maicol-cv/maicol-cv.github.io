@@ -3,129 +3,479 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maicol Oviedo Quintero - Página Personal</title>
+    <title>Maicol Oviedo Quintero — Desarrollador Full Stack</title>
+    <meta name="description" content="Maicol Oviedo Quintero — Desarrollador Full Stack. Java, Spring Boot, Spring Integration, Vue, Angular y Google Cloud.">
+    <meta name="theme-color" content="#07090d">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <header>
-        <h1>Maicol Oviedo Quintero</h1>
-    </header>
-    <div class="container">
-        <div class="profile">
-            <img src="assets/images/perfil.png" alt="Foto de Maicol Oviedo Quintero">
-            <div>
-                <h2>Perfil</h2>
-                <p>
-                    La tecnología y el desarrollo de software son mi <strong>pasión</strong>. Me encanta <strong>explorar nuevos conocimientos</strong> y me enfoco en <strong>aprender las cosas a fondo</strong> y de manera eficiente. Aplico este conocimiento en la solución de los <strong>desafíos recurrentes</strong> que la vida presenta.
-                </p>
-                <p>
-                    Siempre trato de hacer las cosas de la <strong>mejor manera posible</strong> y no me rindo hasta lograrlas. Disfruto <strong>trabajar en equipo</strong>, compartiendo ideas y <strong>aprendiendo de los demás</strong>, porque creo que siempre hay algo que mejorar o descubrir.
-                </p>
-                <p>
-                    Mi meta es seguir <strong>creciendo</strong>, dar lo mejor de mí cada día y ser parte de <strong>proyectos que realmente marquen la diferencia</strong>.
-                </p>
-            </div>
-        </div>
-        
-        <div class="achievements">
-            <h2>Experiencia</h2>
-            <p>
-                Me he desempeñado como <strong>desarrollador independiente</strong> en una microempresa, donde hemos logrado <strong>sacar a flote diferentes soluciones</strong> con un gran <strong>impacto en el flujo de negocios</strong> de los clientes.
-            </p>
-        </div>
-        
-        <div class="skills">
-            <h2>Habilidades Blandas</h2>
-            <div class="skills-columns">
-                <div>
-                    <ul style="list-style: none; padding: 0; margin: 0;">
-                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
-                            <span style="font-size: 20px; margin-right: 5px;">👥</span>
-                            Trabajo en equipo y comunicación efectiva
-                        </li>
-                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
-                            <span style="font-size: 20px; margin-right: 5px;">💬</span>
-                            Resolución de problemas y pensamiento analítico
-                        </li>
-                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
-                            <span style="font-size: 20px; margin-right: 5px;">🛠️</span>
-                            Adaptabilidad y aprendizaje continuo
-                        </li>
-                        <li style="display: flex; align-items: center; margin-bottom: 10px;">
-                            <span style="font-size: 20px; margin-right: 5px;">🎨</span>
-                            Creatividad y orientación a resultados
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <div class="progress" aria-hidden="true"></div>
 
-        <div class="skills">
-            <h2>Habilidades Técnicas</h2>
-            <div class="skills-columns">
-                <div>
-                    <h3>Lenguajes</h3>
-                    <ul>
-                        <li>Java</li>
-                        <li>Python</li>
-                        <li>TypeScript</li>
-                        <li>C#</li>
-                        <li>Html, CSS</li>
-                    </ul>
+    <nav class="nav">
+        <div class="wrap nav-inner">
+            <a href="#top" class="brand">MO<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#blandas">Habilidades</a></li>
+                <li><a href="#tecnicas">Tecnologías</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#formacion">Formación</a></li>
+            </ul>
+            <a href="mailto:maiicoloviedo@gmail.com" class="nav-cta">Contacto</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="wrap">
+            <p class="pill reveal"><span class="dot"></span> Disponible para nuevos retos</p>
+            <h1 class="reveal">Maicol Oviedo <span class="grad">Quintero</span></h1>
+            <p class="role reveal">Desarrollador Full Stack <span>/</span> Analista de desarrollo</p>
+            <p class="lead reveal">
+                Construyo aplicaciones en producción de punta a punta — con foco en el trabajo en equipo,
+                la resolución de problemas y el código que se puede mantener.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="mailto:maiicoloviedo@gmail.com" class="btn btn-primary">Escríbeme <span>→</span></a>
+                <a href="https://github.com/Maicol-Oviedo" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <ul class="meta reveal-group">
+                <li class="reveal"><span>Ubicación</span>Marinilla, Antioquia</li>
+                <li class="reveal"><span>Correo</span><a href="mailto:maiicoloviedo@gmail.com">maiicoloviedo@gmail.com</a></li>
+                <li class="reveal"><span>Teléfono</span><a href="tel:+573505797793">350 579 7793</a></li>
+                <li class="reveal"><span>Certificación</span>Google Cloud ACE</li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- 01 Sobre mí -->
+        <section class="section" id="sobre-mi">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">01</span>
+                    <h2>Sobre mí</h2>
                 </div>
-                <div>
-                    <h3>Herraminetas de desarrollo</h3>
-                    <ul>
-                        <li>Visual Studio Code</li>
-                        <li>Visual Studio</li>
-                        <li>WebStorm</li>
-                        <li>IntelliJ</li>
-                        <li>Eclipse</li>
-                    </ul>
+                <div class="about">
+                    <p class="quote reveal">
+                        “Cuando algo no tiene una solución directa, me meto a fondo hasta entenderlo
+                        y dejarlo <span class="grad">bien resuelto</span>.”
+                    </p>
+                    <div class="about-text reveal">
+                        <p>
+                            Soy desarrollador full stack con más de un año de experiencia construyendo aplicaciones
+                            reales en producción. He trabajado en todo el espectro — desde interfaces con Vue y Angular
+                            hasta APIs con Spring Boot e integraciones empresariales con patrones EIP usando Spring
+                            Integration.
+                        </p>
+                        <p>
+                            Tengo certificación Google Cloud Associate Cloud Engineer y experiencia real desplegando
+                            en GCP. Me importa la calidad del código: que funcione, que sea mantenible y que quien
+                            llegue después entienda cómo está construido.
+                        </p>
+                    </div>
                 </div>
-                <div>
-                    <h3>Frameworks</h3>
-                    <ul>
-                        <li>Spring</li>
-                        <li>Express</li>
-                        <li>Vue</li>
-                        <li>Angular</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Bases de datos</h3>
-                    <ul>
-                        <li>SQL</li>
-                        <li>PostgreSQL</li>
-                        <li>NoSQL</li>
-                        <li>MongoDB</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Patrones de diseño</h3>
-                    <ul>
-                        <li>MVC</li>
-                        <li>DDD</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Otros</h3>
-                    <ul>
-                        <li>Firebase(Cloud Storage, Firestore Database, Cloud Functions)</li>
-                    </ul>
+                <div class="stats reveal-group">
+                    <div class="stat reveal"><strong>+1</strong><span>año en producción</span></div>
+                    <div class="stat reveal"><strong>4</strong><span>sitios en producción</span></div>
+                    <div class="stat reveal"><strong>GCP</strong><span>Associate Cloud Engineer</span></div>
+                    <div class="stat reveal"><strong>Full</strong><span>stack, de punta a punta</span></div>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <!-- 02 Habilidades blandas -->
+        <section class="section" id="blandas">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">02</span>
+                    <h2>Habilidades blandas</h2>
+                    <p class="section-sub">Lo que aporto a un equipo, más allá del código.</p>
+                </div>
+                <div class="soft-grid reveal-group">
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Trabajo en equipo y comunicación</h3>
+                        <p>Colaboro de inicio a fin con el equipo, comparto contexto con claridad y escribo código pensado para quien lo lea después.</p>
+                    </article>
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+                        </div>
+                        <h3>Resolución de problemas</h3>
+                        <p>Cuando algo no tiene solución directa, investigo a fondo hasta entender la causa y dejarlo bien resuelto.</p>
+                    </article>
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+                        </div>
+                        <h3>Pensamiento analítico</h3>
+                        <p>Diseño antes de programar: modelo de dominio, contratos de API y flujo de datos claros desde el principio.</p>
+                    </article>
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+                        </div>
+                        <h3>Adaptabilidad y aprendizaje continuo</h3>
+                        <p>Me muevo con facilidad entre frontend, backend y cloud, y asimilo rápido nuevas tecnologías y cambios.</p>
+                    </article>
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+                        </div>
+                        <h3>Orientación al logro</h3>
+                        <p>Me enfoco en entregar resultados reales: proyectos que hoy están en producción y aportan valor al negocio.</p>
+                    </article>
+                    <article class="soft card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg>
+                        </div>
+                        <h3>Creatividad y compromiso</h3>
+                        <p>Busco soluciones creativas y mantenibles, y me comprometo con la calidad de cada entrega.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 Habilidades técnicas -->
+        <section class="section" id="tecnicas">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">03</span>
+                    <h2>Habilidades técnicas</h2>
+                    <p class="section-sub">Tecnologías con las que construyo día a día.</p>
+                </div>
+                <div class="tech-grid reveal-group">
+                    <div class="tech card reveal">
+                        <h4>Lenguajes</h4>
+                        <ul class="chips"><li>Java</li><li>TypeScript</li><li>JavaScript</li></ul>
+                    </div>
+                    <div class="tech card reveal">
+                        <h4>Frameworks</h4>
+                        <ul class="chips"><li>Spring Boot</li><li>Spring Integration</li><li>Node.js</li><li>Express</li><li>NestJS</li><li>Vue.js</li><li>Angular</li></ul>
+                    </div>
+                    <div class="tech card reveal">
+                        <h4>Bases de datos</h4>
+                        <ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>Firestore</li><li>BigQuery</li></ul>
+                    </div>
+                    <div class="tech card reveal">
+                        <h4>Cloud y DevOps</h4>
+                        <ul class="chips"><li>Google Cloud</li><li>Cloud Run</li><li>Cloud Build</li><li>Secret Manager</li><li>Firebase</li><li>Docker</li><li>Git</li><li>CI/CD</li></ul>
+                    </div>
+                    <div class="tech card reveal">
+                        <h4>Seguridad</h4>
+                        <ul class="chips"><li>Spring Security</li><li>JWT</li><li>Auth0</li><li>Firebase Auth</li></ul>
+                    </div>
+                    <div class="tech card reveal">
+                        <h4>Arquitectura</h4>
+                        <ul class="chips"><li>Hexagonal</li><li>SOLID</li><li>DDD</li><li>MVC</li><li>EIP</li><li>Clean Code</li><li>REST APIs</li></ul>
+                    </div>
+                    <div class="tech card reveal wide">
+                        <h4>Inteligencia artificial</h4>
+                        <ul class="chips"><li>IA y automatización</li><li>MCP — Model Context Protocol</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 Experiencia -->
+        <section class="section" id="experiencia">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">04</span>
+                    <h2>Experiencia</h2>
+                </div>
+                <div class="timeline">
+                    <article class="job reveal">
+                        <div class="job-head">
+                            <div>
+                                <h3>Desarrollador Full Stack</h3>
+                                <p class="company">Contratista</p>
+                            </div>
+                            <time>Mayo 2026 — Presente</time>
+                        </div>
+                        <div class="item">
+                            <h4>Microservicio de integración empresarial</h4>
+                            <ul class="chips sm"><li>Java</li><li>Spring Integration</li><li>BigQuery</li></ul>
+                            <p>
+                                Microservicio para gestionar integraciones con APIs externas, implementado con patrones
+                                de integración empresarial (EIP) mediante Spring Integration en lugar de REST tradicional.
+                                Recibe eventos a través de un inbound gateway, ejecuta la transformación e integración y
+                                persiste los resultados en BigQuery. El diseño desacopla las fuentes externas del núcleo,
+                                facilita sumar nuevas integraciones sin tocar la lógica central y mejora la mantenibilidad.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="job reveal">
+                        <div class="job-head">
+                            <div>
+                                <h3>Desarrollador Full Stack</h3>
+                                <p class="company">Chiwiro Inc.</p>
+                            </div>
+                            <time>2024 — 2025 · 20 meses</time>
+                        </div>
+                        <div class="item">
+                            <h4>Towers — ACTtelecom</h4>
+                            <ul class="chips sm"><li>Node.js</li><li>Express</li><li>Vue.js</li></ul>
+                            <p>
+                                Participé en el desarrollo full stack de esta plataforma de gestión operativa para una
+                                empresa de telecomunicaciones de Estados Unidos. En el backend construí APIs con Node.js y
+                                Express siguiendo arquitectura hexagonal, con separación clara entre dominio, aplicación e
+                                infraestructura. En el frontend desarrollé interfaces y flujos de usuario con Vue.js. El uso
+                                de arquitectura limpia facilitó el mantenimiento y la evolución del sistema sin necesidad de
+                                reestructurar lo que ya estaba hecho.
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h4>Firment Agency</h4>
+                            <ul class="chips sm"><li>Vue.js</li><li>TypeScript</li></ul>
+                            <p>
+                                Sitio web para una agencia de seguros de Estados Unidos, desde el inicio hasta la entrega
+                                final. Trabajo centrado en el frontend — componentes, interfaces y lógica de presentación —
+                                colaborando con el equipo durante todo el ciclo del proyecto.
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h4>ACTtelecom — Sitio web</h4>
+                            <ul class="chips sm"><li>Refactorización frontend</li></ul>
+                            <p>
+                                Reestructuración de componentes frontend del sitio corporativo, aplicando separación de
+                                responsabilidades y buenas prácticas para mejorar la mantenibilidad del código.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 Proyectos -->
+        <section class="section" id="proyectos">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">05</span>
+                    <h2>Proyectos</h2>
+                </div>
+
+                <h3 class="sub reveal">En producción</h3>
+                <div class="cards reveal-group">
+                    <a class="link-card card reveal" href="https://towers.acttelecom.com" target="_blank" rel="noopener">
+                        <span class="card-url">towers.acttelecom.com</span>
+                        <span class="card-title">Plataforma de gestión ACTtelecom</span>
+                        <span class="arrow">↗</span>
+                    </a>
+                    <a class="link-card card reveal" href="https://firmentagency.com/es" target="_blank" rel="noopener">
+                        <span class="card-url">firmentagency.com</span>
+                        <span class="card-title">Firment Agency</span>
+                        <span class="arrow">↗</span>
+                    </a>
+                    <a class="link-card card reveal" href="https://acttelecom.com/es" target="_blank" rel="noopener">
+                        <span class="card-url">acttelecom.com</span>
+                        <span class="card-title">ACTtelecom — sitio corporativo</span>
+                        <span class="arrow">↗</span>
+                    </a>
+                    <a class="link-card card reveal" href="https://chiwiro.com" target="_blank" rel="noopener">
+                        <span class="card-url">chiwiro.com</span>
+                        <span class="card-title">Chiwiro Inc.</span>
+                        <span class="arrow">↗</span>
+                    </a>
+                </div>
+
+                <h3 class="sub reveal">Académicos</h3>
+                <div class="academic reveal-group">
+                    <article class="card reveal">
+                        <div class="proj-head">
+                            <div>
+                                <h4>Aplicación Full Stack</h4>
+                                <p class="company">Ingeniería de Software II · UCO</p>
+                            </div>
+                            <ul class="chips sm"><li>Spring Boot</li><li>Vue.js</li><li>Pinia</li><li>Auth0</li><li>Cloud Run</li><li>Secret Manager</li><li>Cloud Build</li></ul>
+                        </div>
+                        <div class="proj-blocks">
+                            <div class="block">
+                                <h5><span>01</span> Levantamiento arquitectónico</h5>
+                                <p>
+                                    Diseñé la arquitectura completa desde cero — antes de escribir código definí los
+                                    arquetipos del sistema, los contratos de API, el modelo de dominio y el flujo de datos
+                                    entre capas.
+                                </p>
+                            </div>
+                            <div class="block">
+                                <h5><span>02</span> Arquetipos y bloques de construcción</h5>
+                                <p>
+                                    Arquitectura Hexagonal (Ports &amp; Adapters) como estructura principal del backend —
+                                    dominio completamente aislado de infraestructura.
+                                </p>
+                                <ul class="layers">
+                                    <li><strong>Dominio</strong> entidades y lógica pura</li>
+                                    <li><strong>Aplicación</strong> casos de uso como orquestadores</li>
+                                    <li><strong>Infraestructura</strong> adaptadores a BD y servicios externos</li>
+                                </ul>
+                                <p>
+                                    Puertos de entrada y salida definidos como interfaces, permitiendo sustituir adaptadores
+                                    sin tocar el dominio. Frontend con arquitectura basada en componentes y Pinia como capa
+                                    de estado.
+                                </p>
+                            </div>
+                            <div class="block">
+                                <h5><span>03</span> Decisiones justificadas</h5>
+                                <ul class="decisions">
+                                    <li><strong>Spring Boot</strong> por su ecosistema de seguridad maduro y facilidad de containerización.</li>
+                                    <li><strong>Auth0</strong> para externalizar la gestión de identidad y no gestionar credenciales directamente.</li>
+                                    <li><strong>Pinia</strong> sobre Vuex por su API más simple y soporte nativo de TypeScript.</li>
+                                    <li><strong>Cloud Run</strong> para despliegue serverless sin infraestructura que mantener.</li>
+                                    <li><strong>Secret Manager</strong> para centralizar secretos — nunca hardcodeados.</li>
+                                    <li><strong>CI/CD</strong> automatizado con Cloud Build + GitHub, sin pasos manuales.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card reveal">
+                        <div class="proj-head">
+                            <div>
+                                <h4>Haibot — Chatbot conversacional</h4>
+                                <p class="company">Proyecto de grado</p>
+                            </div>
+                            <ul class="chips sm"><li>NestJS</li><li>Vue.js</li><li>Rasa</li></ul>
+                        </div>
+                        <div class="proj-blocks">
+                            <div class="block">
+                                <h5><span>01</span> El proyecto</h5>
+                                <p>
+                                    Codesarrollo de un chatbot de apoyo para cuidadores de niños con TDAH. Rasa analiza las
+                                    conversaciones y recomienda recursos relevantes según el contexto de cada interacción.
+                                </p>
+                            </div>
+                            <div class="block">
+                                <h5><span>02</span> Dos perfiles</h5>
+                                <ul class="layers">
+                                    <li><strong>Profesionales</strong> psicólogos y especialistas que cargan recursos informativos</li>
+                                    <li><strong>Cuidadores</strong> interactúan con el bot y reciben recomendaciones</li>
+                                </ul>
+                            </div>
+                            <div class="block">
+                                <h5><span>03</span> Mi participación</h5>
+                                <p>
+                                    Participé desde el inicio — levantamiento de requisitos, diseño del sistema y desarrollo
+                                    full stack con NestJS en el backend y Vue.js en el frontend.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 Formación -->
+        <section class="section" id="formacion">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <span class="num">06</span>
+                    <h2>Formación</h2>
+                </div>
+                <div class="edu-grid reveal-group">
+                    <div class="edu card reveal highlight">
+                        <time>2026</time>
+                        <h4>Google Cloud Certified — Associate Cloud Engineer</h4>
+                        <p>Google Cloud</p>
+                    </div>
+                    <div class="edu card reveal">
+                        <time>En curso · 2026</time>
+                        <h4>Ingeniería de Sistemas</h4>
+                        <p>Universidad Católica de Oriente</p>
+                    </div>
+                    <div class="edu card reveal">
+                        <time>2013</time>
+                        <h4>Bachiller Académico</h4>
+                        <p>IE TISD Simona Duque, Marinilla</p>
+                    </div>
+                    <div class="edu card reveal">
+                        <time>Idiomas</time>
+                        <h4>Español nativo · Inglés básico</h4>
+                        <p>Referencias disponibles a solicitud</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="wrap">
+                <p class="pill reveal"><span class="dot"></span> Contacto</p>
+                <h2 class="reveal">¿Construimos algo <span class="grad">juntos</span>?</h2>
+                <a href="mailto:maiicoloviedo@gmail.com" class="btn btn-primary btn-lg reveal">maiicoloviedo@gmail.com <span>→</span></a>
+            </div>
+        </section>
+    </main>
 
     <footer class="footer">
-        <p>&copy; 2025 Maicol Oviedo Quintero. Todos los derechos reservados.</p>
-        <p class="footer-class">Visita nuestra <a href="privacy-policy.html" class="custom-link">Política de Privacidad</a>.</p>
-        <p class="footer-class">Contacto: <a href="mailto:maiicoloviedo@gmail.com" class="custom-link">maiicoloviedo@gmail.com</a></p>
+        <div class="wrap footer-inner">
+            <p>&copy; 2026 Maicol Oviedo Quintero</p>
+            <p>
+                <a href="https://github.com/Maicol-Oviedo" target="_blank" rel="noopener">GitHub</a>
+                <a href="privacy-policy.html">Política de privacidad</a>
+            </p>
+        </div>
     </footer>
 
+    <script>
+        (function () {
+            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            // Aparición escalonada de los grupos
+            document.querySelectorAll('.reveal-group').forEach(function (group) {
+                group.querySelectorAll(':scope > .reveal').forEach(function (el, i) {
+                    el.style.transitionDelay = (i * 80) + 'ms';
+                });
+            });
+
+            var items = document.querySelectorAll('.reveal');
+            if (reduce || !('IntersectionObserver' in window)) {
+                items.forEach(function (el) { el.classList.add('in'); });
+            } else {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+                    });
+                }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+                items.forEach(function (el) { io.observe(el); });
+            }
+
+            // Brillo que sigue al cursor en las tarjetas
+            document.querySelectorAll('.card').forEach(function (card) {
+                card.addEventListener('pointermove', function (e) {
+                    var r = card.getBoundingClientRect();
+                    card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                    card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+                });
+            });
+
+            // Barra de progreso y enlace activo del menú
+            var bar = document.querySelector('.progress');
+            var links = document.querySelectorAll('.nav-links a');
+            var sections = Array.prototype.map.call(links, function (a) {
+                return document.querySelector(a.getAttribute('href'));
+            });
+            function onScroll() {
+                var h = document.documentElement;
+                var max = h.scrollHeight - h.clientHeight;
+                bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+                var current = -1;
+                sections.forEach(function (s, i) {
+                    if (s && s.getBoundingClientRect().top < window.innerHeight * 0.4) current = i;
+                });
+                links.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+                document.querySelector('.nav').classList.toggle('scrolled', h.scrollTop > 10);
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
+    </script>
 </body>
 </html>
